@@ -52,3 +52,45 @@
 * Provide login credentials to obtain token to make API calls
 
 * Use web console to navigate projects
+
+
+## Resource Quotas
+* OpenShift can limit:
+
+* Number of objects created in project
+
+* Amount of compute/memory/storage resources requested across objects in project
+
+* According to specified label, this could be to limit department of developers or environment such as "test"
+
+* Several teams can share single OpenShift cluster
+
+* Each team in own project or projects
+
+* Resource quotas prevent teams from depriving each other of cluster resources
+
+* ResourceQuota object enumerates hard resource usage limits per project
+
+## Quotas and Limits
+
+Compute Resources Managed by Quota Across all Pods in Non-terminal State
+
+
+| Resource Name        | Description           | 
+| ------------- |:-------------:| 
+| cpu requests.cpu            | Sum of CPU requests cannot exceed this value   |
+| cpu requests.cpu            | Sum of CPU requests cannot exceed this value   |
+| memory requests.memory            | Sum of memory requests cannot exceed this value   |
+| limits.cpu | Sum of CPU limits cannot exceed this value  |
+| limits.memory | Sum of memory limits cannot exceed this value |
+| pods | Total number of pods in non-terminal state that can exist in project (pod is in terminal state if status.phase in (Failed, Succeeded) is true)|
+| replicationcontrollers | Total number of replication controllers that can exist in project|
+| resourcequotas | Total number of resource quotas that can exist in project |
+| services | Total number of services that can exist in project |
+
+
+
+
+
+
+
