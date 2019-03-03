@@ -109,5 +109,8 @@ Compute Resources Managed by Quota Across all Pods in Non-terminal State
 ** Current system usage statistics
 
 
-
+to view quota 
+```
+$ oc get quota -n demoproject
+```
 
