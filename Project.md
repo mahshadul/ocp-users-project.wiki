@@ -92,21 +92,21 @@ Compute Resources Managed by Quota Across all Pods in Non-terminal State
 ## Quota Enforcement
 * After quota created in project:
 
-** Project restricts ability to create resources that may violate quota constraint
+* * Project restricts ability to create resources that may violate quota constraint
 
-** Usage statistics are calculated every few seconds (configurable)
+* * Usage statistics are calculated every few seconds (configurable)
 
 * If project modification will exceed quota:
 
-** Server denies action
+* * Server denies action
 
-** Returns error message
+* * Returns error message
 
 * Error message includes:
 
-** Quota constraint violated
+* * Quota constraint violated
 
-** Current system usage statistics
+* *  Current system usage statistics
 
 
 to view quota 
